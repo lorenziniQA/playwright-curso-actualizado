@@ -1,0 +1,20 @@
+[
+    {
+        "nombre": "",
+        "apellido": "Venigni",
+        "codigo postal": "51000",
+        "esperado": "Error: First Name is required"
+    },
+    {
+        "nombre": "Lorenzini",
+        "apellido": "",
+        "codigo postal": "51000",
+        "esperado": "Error: Last Name is required"
+    },
+     {
+        "nombre": "Lorenzini",
+        "apellido": "Venigni",
+        "codigo postal": "",
+        "esperado": "Error: Postal Code is required"
+    }
+]

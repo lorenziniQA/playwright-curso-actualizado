@@ -1,0 +1,12 @@
+[
+    {
+        "usuario": "standard_user",
+        "clave": "secret_sauce",
+        "esperado": "Products"
+    },
+    {
+        "usuario": "locked_out_user",
+        "clave": "secret_sauce",
+        "esperado": "Sorry, this user has been locked out."
+    }
+]

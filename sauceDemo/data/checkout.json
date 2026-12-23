@@ -1,0 +1,5 @@
+[
+  { "caso": "sin nombre", "nombre": "", "apellido": "Pérez", "postal": "0000", "error": "Error: First Name is required" },
+  { "caso": "sin apellido", "nombre": "Ana", "apellido": "", "postal": "0000", "error": "Error: Last Name is required" },
+  { "caso": "sin código postal", "nombre": "Ana", "apellido": "Pérez", "postal": "", "error": "Error: Postal Code is required" }
+]

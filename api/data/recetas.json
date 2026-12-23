@@ -1,0 +1,32 @@
+﻿[
+  {
+    "id": 1,
+    "expectedStatus": 200,
+    "exists": true,
+    "name": "Classic Margherita Pizza"
+  },
+  {
+    "id": 2,
+    "expectedStatus": 200,
+    "exists": true,
+    "name": "Vegetarian Stir-Fry"
+  },
+  {
+    "id": 50,
+    "expectedStatus": 200,
+    "exists": true,
+    "name": "Pineapple Coconut Smoothie"
+  },
+  {
+    "id": 51,
+    "expectedStatus": 404,
+    "exists": false,
+    "errorMessage": "Recipe with id '51' not found"
+  },
+  {
+    "id": 9999,
+    "expectedStatus": 404,
+    "exists": false,
+    "errorMessage": "Recipe with id '9999' not found"
+  }
+]

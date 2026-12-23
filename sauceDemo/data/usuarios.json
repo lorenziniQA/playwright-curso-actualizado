@@ -1,0 +1,7 @@
+[
+  { "caso": "válido", "usuario": "standard_user", "clave": "secret_sauce", "error": "" },
+  { "caso": "bloqueado", "usuario": "locked_out_user", "clave": "secret_sauce", "error": "Sorry, this user has been locked out." },
+  { "caso": "clave incorrecta", "usuario": "standard_user", "clave": "mala", "error": "Username and password do not match" },
+  { "caso": "sin usuario", "usuario": "", "clave": "secret_sauce", "error": "Username is required" },
+  { "caso": "sin clave", "usuario": "standard_user", "clave": "", "error": "Password is required" }
+]
