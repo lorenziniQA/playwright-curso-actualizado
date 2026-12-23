@@ -21,4 +21,9 @@ test.describe('Catálogo', () => {
     await inventarioConSesion.ordenarPor('za');
     await expect(inventarioConSesion.nombres.first()).toHaveText('Test.allTheThings() T-Shirt (Red)');
   });
+  test('ordenar por nombre de la A a la Z', async ({ inventarioConSesion }) => {
+    await inventarioConSesion.ordenarPor('az');
+    await expect(inventarioConSesion.nombres.first()).toHaveText('Sauce Labs Backpack');
+  });
+
 });
